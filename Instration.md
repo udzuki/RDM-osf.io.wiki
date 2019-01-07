@@ -2,6 +2,8 @@ https://github.com/RCOSDP/RDM-osf.io/blob/nii-mergework-201802/README-docker-com
 
 > Mac: $ gem install docker-sync
 
+`sudo` is necessary. For `You don't have write permissions for the /usr/bin directory.` error, use `-n /usr/local/bin` option. That is,
+
 ```
-$ gem install docker-sync -n /usr/local/bin
+$ sudo gem install docker-sync -n /usr/local/bin
 ```
