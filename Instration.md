@@ -7,3 +7,7 @@ https://github.com/RCOSDP/RDM-osf.io/blob/nii-mergework-201802/README-docker-com
 ```
 $ sudo gem install docker-sync -n /usr/local/bin
 ```
+
+> OPTIONAL (uncomment the below lines if you will use remote debugging) Environment variables (incl. remote debugging)
+
+このコメントを外すと立ち上がらない（要調査）
