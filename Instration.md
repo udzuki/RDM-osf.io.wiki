@@ -2,11 +2,11 @@
 
 https://github.com/RCOSDP/RDM-osf.io/blob/nii-mergework-201802/README-docker-compose.md
 
-## High sierra 問題
+## docker-sync のインストール
 
 > Mac: $ gem install docker-sync
 
-`sudo` is necessary. For `You don't have write permissions for the /usr/bin directory.` error, use `-n /usr/local/bin` option. That is,
+`sudo` が必要。 `You don't have write permissions for the /usr/bin directory.` が出た場合、 `-n /usr/local/bin` オプションが必要。
 
 ```
 $ sudo gem install docker-sync -n /usr/local/bin
